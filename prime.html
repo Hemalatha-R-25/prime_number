@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Prime</title>
+        <link rel="javasrcipt" href="C:\Users\hemar\OneDrive\Desktop\class\github\prime.js">
+    </head>
+    <body>
+        <h1 style="font-size: larger;font-weight: 500;"><b>FIND THE NUMBER IS PRIME OR NOT</b></h1>
+        <div id="inputSection">
+         <label for="num">Number</label><br>
+        <input type="number" id="num"name="num"><br><br>
+        <button onclick="Prime()">click me</button>
+        </div>
+        <p id="demo"></p>
+        <script>
+            function Prime(){
+                let count=0;
+            let x=Number(document.getElementById("num").value);
+            for(let i=2;i<x;i++)
+            {
+                if(x%i==0)
+            {
+                count++;
+            }
+            }
+                if(count==0)
+            {
+                document.getElementById("demo").innerHTML=x+" is "+" prime number";
+            }
+            else{
+                document.getElementById("demo").innerHTML=x+" is "+"not a prime number";
+            }
+            document.getElementById("inputSection").style.display = "none";
+        }
+        </script>
+    </body>
+</html>
